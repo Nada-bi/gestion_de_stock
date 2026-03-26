@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard - Gestion de Stock</title>
+</head>
+<body>
+<h1>Dashboard Admin</h1>
+<table border="1">
+    <tr>
+        <th>ID</th><th>Nom</th><th>Quantité</th><th>Prix Unitaire</th>
+    </tr>
+    {% for p in produits %}
+    <tr>
+        <td>{{ p.id }}</td>
+        <td>{{ p.nom }}</td>
+        <td>{{ p.quantite }}</td>
+        <td>{{ p.prix_unitaire }}</td>
+    </tr>
+    {% endfor %}
+</table>
+<a href="/">Déconnexion</a>
+</body>
+</html>
